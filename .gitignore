@@ -1,0 +1,24 @@
+# Gradle
+/.gradle/
+**/build/
+
+# Android / native build output
+/core/.cxx/
+**/.cxx/
+/.externalNativeBuild/
+.externalNativeBuild/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Local machine / SDK config
+local.properties
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
