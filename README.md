@@ -1,5 +1,7 @@
 # veilvault-core
 
+![CI](https://github.com/DG-Lev/veilvault-crypto-core/actions/workflows/ci.yml/badge.svg)
+
 `veilvault-core` contains the cryptographic vault format and local storage
 boundary used by the VeilVault Android password manager.
 
